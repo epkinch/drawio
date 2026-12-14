@@ -28,8 +28,16 @@
         <mxCell id="3R5iDuz6evPZlflTtP1M-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Translate string to French using Cline and our shared translation prompt" vertex="1">
           <mxGeometry height="60" width="120" x="430" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="3R5iDuz6evPZlflTtP1M-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Add both strings int our localization systems" vertex="1">
+        <mxCell id="Ax98kzPpYdxc-f3sKInQ-1" edge="1" parent="1" source="3R5iDuz6evPZlflTtP1M-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Ax98kzPpYdxc-f3sKInQ-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3R5iDuz6evPZlflTtP1M-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Add both strings into our localization systems" vertex="1">
           <mxGeometry height="60" width="120" x="590" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Ax98kzPpYdxc-f3sKInQ-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Check-in changes" vertex="1">
+          <mxGeometry height="60" width="120" x="750" y="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
